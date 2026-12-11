@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
-// This code is for navbar
+
 function Navbar() {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
